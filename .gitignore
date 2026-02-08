@@ -3,6 +3,9 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# app specific
+stock_data.csv
+
 # C extensions
 *.so
 
